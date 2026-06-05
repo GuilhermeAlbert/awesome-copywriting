@@ -1,4 +1,4 @@
-# awesome-copywriting [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome Copywriting [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > A curated list of influential copywriters, proven frameworks, swipe files, and study resources, from classical rhetoric to modern direct response.
 
@@ -9,11 +9,11 @@ Inclusion criteria: documented impact, a body of work worth studying, and at lea
 ## Contents
 
 - [What is Copywriting](#what-is-copywriting)
+- [Documentation](#documentation)
 - [Players](#players)
 - [Frameworks](#frameworks)
 - [Swipe Files & Copy Examples](#swipe-files--copy-examples)
-- [Books & Resources](#books--resources)
-- [Contributing](#contributing)
+- [Communities and Newsletters](#communities-and-newsletters)
 
 ---
 
@@ -24,6 +24,12 @@ Copywriting is writing with intent. The objective is to move someone toward a de
 The channels changed, but the mechanism stayed the same. Aristotle described the foundations of persuasion centuries ago. Today, the same logic shows up in emails, landing pages, VSLs, and ads. You are still writing for a human being with limited attention, existing beliefs, and concrete desires.
 
 Great copywriters are strong writers, but better researchers. They understand people first, then choose words.
+
+---
+
+## Documentation
+
+See the [docs index](docs/README.md) for companion guides on methodology, frameworks, players, swipe files, reading paths, glossary, and style rules. Start with [methodology](docs/methodology.md) for inclusion criteria and [style guide](docs/style_guide.md) for editorial rules.
 
 ---
 
@@ -381,13 +387,9 @@ Proven structural patterns for organizing persuasive writing.
 
 Eugene Schwartz identified five stages: **Unaware -> Problem Aware -> Solution Aware -> Product Aware -> Most Aware.** Good copy matches the stage of awareness.
 
-- [Breakthrough Advertising - source text](https://www.amazon.com/Breakthrough-Advertising-Eugene-M-Schwartz/dp/0887232981)
-
 ### RMBC (Stefan Georgi)
 
 **Research -> Mechanism -> Brief -> Copy.** Forces you to identify why the offer works before drafting the message.
-
-- [RMBC Method](https://stefangeorgi.com/)
 
 ### Ethos / Pathos / Logos (Aristotle)
 
@@ -401,13 +403,9 @@ The original framework. **Ethos** builds credibility, **Pathos** creates emotion
 
 Free lead magnet -> low-ticket front-end -> core offer -> high-ticket upsell -> continuity. Funnel structure affects how copy is written at each step.
 
-- [DotCom Secrets - free](https://dotcomsecrets.com/)
-
 ### Grand Slam Offer (Alex Hormozi)
 
 Desired outcome + compressed timeline + risk reversal + obstacle-removing bonuses.
-
-- [$100M Offers - free](https://acquisition.com/training/offers)
 
 ---
 
@@ -415,48 +413,19 @@ Desired outcome + compressed timeline + risk reversal + obstacle-removing bonuse
 
 Archives of real copy worth studying: ads, emails, sales letters, and VSLs.
 
-- [swiped.co](https://swiped.co/) - largest annotated archive of ads and sales letters
-- [Swiper](https://swiper.com.br/) - Brazilian swipe file with ads, VSLs, landing pages, and translated copy references in Portuguese
-- [swiped.co/niche/financial/](https://swiped.co/niche/financial/) - financial niche swipe file
-- [swiped.co/niche/health/](https://swiped.co/niche/health/) - health niche swipe file
-- [swiped.co/person/gary-halbert/](https://swiped.co/person/gary-halbert/) - Halbert archive
-- [The Gary Halbert Letter](https://www.thegaryhalbertletter.com/) - complete newsletter archive, free
-- [Bencivenga Bullets](https://www.bencivengabullets.com/) - Bencivenga's newsletter archive, free
-- [The Boron Letters](https://www.theboronletters.com/) - Halbert's letters to his son, free
-- [Adbeat](https://www.adbeat.com/) - competitive intelligence on paid display ads
-- [AdSpy](https://adspy.com/) - Facebook and Instagram ads archive
+- [swiped.co](https://swiped.co/) - Largest annotated archive of ads and sales letters.
+- [Swiper](https://swiper.com.br/) - Brazilian swipe file with ads, VSLs, landing pages, and translated copy references in Portuguese.
+- [swiped.co/niche/financial/](https://swiped.co/niche/financial/) - Financial niche swipe file.
+- [swiped.co/niche/health/](https://swiped.co/niche/health/) - Health niche swipe file.
+- [Adbeat](https://www.adbeat.com/) - Competitive intelligence on paid display ads.
+- [AdSpy](https://adspy.com/) - Facebook and Instagram ads archive.
 
 ---
 
-## Books & Resources
+## Communities and Newsletters
 
-### Essential reading
-
-- _Scientific Advertising_ - Claude C. Hopkins ([free](https://www.scientificadvertising.com/))
-- _Breakthrough Advertising_ - Eugene Schwartz
-- _The Robert Collier Letter Book_ - Robert Collier
-- _Tested Advertising Methods_ - John Caples
-- _The Adweek Copywriting Handbook_ - Joseph Sugarman
-- _The Ultimate Sales Letter_ - Dan Kennedy
-- _Ogilvy on Advertising_ - David Ogilvy
-- _Reality in Advertising_ - Rosser Reeves
-- _The Boron Letters_ - Gary Halbert ([free](https://www.theboronletters.com/))
-- _$100M Offers_ - Alex Hormozi ([free](https://acquisition.com/training/offers))
-- _DotCom Secrets_ - Russell Brunson ([free](https://dotcomsecrets.com/))
-- _Launch_ - Jeff Walker
-
-### Communities and newsletters
-
-- [Copyhackers](https://copyhackers.com/) - conversion copywriting training
-- [AWAI](https://www.awai.com/) - American Writers & Artists Institute
-- [The Copywriter Club](https://thecopywriterclub.com/) - podcast and community
-- [Email Players](https://bensettle.com/email-players/) - Ben Settle's paid newsletter
-- [Copy Accelerator](https://copyaccelerator.com/) - Stefan Georgi's community
-
-### Reference
-
-- [swiped.co](https://swiped.co/) - annotated swipe file archive
-- [CXL Blog - Ancient Copywriting](https://cxl.com/blog/ancient-copywriting-guide/) - Aristotle and Cicero applied to modern copy
+- [AWAI](https://www.awai.com/) - American Writers & Artists Institute.
+- [The Copywriter Club](https://thecopywriterclub.com/) - Podcast and community for copywriters.
 
 ---
 
@@ -465,9 +434,3 @@ Archives of real copy worth studying: ads, emails, sales letters, and VSLs.
 This list follows the [Awesome manifesto](https://github.com/sindresorhus/awesome/blob/main/awesome.md).
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a PR.
-
----
-
-## License
-
-[MIT](LICENSE): permissive open-source license.
