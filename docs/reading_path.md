@@ -63,3 +63,26 @@ For Brazilian and Portuguese-language markets, compare local references with cla
 ## Free-First Route
 
 Start with public books, archives, lectures, and official free training before buying courses. Paid material can be useful, but the list should remain valuable without requiring purchase.
+
+## Choose A Practice Track
+
+Use the resources in the root [Books](../README.md#books) and [Research, Testing, and Style](../README.md#research-testing-and-style) sections to deepen one skill at a time.
+
+| Track | Start with | Practice |
+| --- | --- | --- |
+| Writing and editing | Bob Bly, Ann Handley, and Henneke Duistermaat | Rewrite one product description for clarity, then explain each edit. |
+| Offers and positioning | April Dunford, Rosser Reeves, and Alex Hormozi | Name the alternatives, differentiated value, and intended buyer before writing a headline. |
+| Customer research | Copyhackers and the research workflow | Collect sourced customer phrases, group them by theme, and draft a message hierarchy. |
+| Email | Laura Belgray, Really Good Emails, and Good Email Copy | Outline a welcome sequence with one purpose and one primary CTA per email. |
+| Ads and hooks | Luke Sullivan, Eddie Shleyner, and platform ad libraries | Write three distinct angles for the same offer and identify the assumption behind each. |
+| Website and product writing | Nicely Said, Mailchimp, and Nielsen Norman Group | Rewrite a page heading, form instruction, and error message for a specific reader and task. |
+| Evaluation | Wynter and the testing workflow | Ask target readers to explain an offer in their own words, revise it, and define a measurable hypothesis. |
+
+## A Four-Week Practice Loop
+
+1. **Research:** choose one offer, define its audience, and collect customer evidence with source notes.
+2. **Draft:** choose a message hierarchy, write three headline angles, and draft one page or email sequence.
+3. **Review:** check claims against evidence, edit for clarity, and ask target readers what they understood.
+4. **Revise and evaluate:** address the misunderstandings, document a test hypothesis, and compare outcomes when a suitable experiment is possible.
+
+Keep the original, the revision, and the reason for each change. See [Research and Testing](research_and_testing.md) for the brief and evaluation checklist.
