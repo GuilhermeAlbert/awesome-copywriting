@@ -89,3 +89,37 @@ Use it to decide what the copy should sell at each stage. A lead magnet, front-e
 Desired outcome + compressed timeline + risk reversal + obstacle-removing bonuses.
 
 Use it to strengthen offer copy before polishing language. Weak offers rarely become strong through wording alone.
+
+## 4 Us
+
+Useful, Urgent, Unique, Ultra-specific.
+
+Use this checklist to review a headline or subject line. Identify what the reader gains, what distinguishes the offer, and which details make the claim concrete. Include urgency only when a real deadline or time-sensitive need supports it.
+
+A headline does not need to maximize every dimension at once. Compare alternatives against the reader's situation.
+
+Source: [Unbounce interview with Marc Aarons](https://unbounce.com/podcast/copywriting-formula-4-u/).
+
+## PASTOR
+
+Ray Edwards organizes the argument around the problem, its consequences, a story and solution, transformation supported by testimony, the offer, and a response.
+
+Use it for sales pages, email sequences, and presentations that need room for explanation and evidence. Describe consequences proportionately and support outcome claims with relevant proof.
+
+Source: [Ray Edwards on PASTOR](https://www.rayedwards.com/go/031).
+
+## Conversion Sequence Heuristic
+
+MECLABS uses motivation, value proposition, incentive, friction, and anxiety to review a conversion experience.
+
+Use it as a diagnostic checklist:
+
+- Does the message match the reader's reason for arriving?
+- Is the value proposition clear and relevant?
+- Does an incentive support the decision?
+- Which effort or confusion creates friction?
+- Which unanswered questions create anxiety?
+
+The formula is a thinking aid. Its coefficients do not let a writer calculate a page's expected conversion rate.
+
+Source: [The MECLABS Conversion Heuristic Applied](https://marketingexperiments.com/conversion-marketing/the-meclabs-conversion-heuristic-applied).

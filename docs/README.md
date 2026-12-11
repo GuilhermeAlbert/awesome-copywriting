@@ -8,6 +8,7 @@ This directory explains how the list is curated and how to study the material wi
 - [Frameworks](frameworks.md) - How to use the main copywriting frameworks in the list.
 - [Players](players.md) - How copywriters, marketers, strategists, and regional figures are classified.
 - [Swipe Files](swipe_files.md) - How to study real ads, sales letters, emails, VSLs, and landing pages.
+- [Research and Testing](research_and_testing.md) - A practical workflow for customer research, message hierarchy, qualitative feedback, and experiments.
 - [Reading Path](reading_path.md) - A staged route for beginners, intermediate writers, and advanced students.
 - [Glossary](glossary.md) - Practical definitions for recurring copywriting terms.
 - [Style Guide](style_guide.md) - Editorial rules for entries, descriptions, quotes, and links.

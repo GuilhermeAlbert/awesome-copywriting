@@ -1,5 +1,10 @@
 # Glossary
 
+
+## A/B Test
+
+An experiment that randomly assigns eligible readers to alternatives and compares a predefined outcome. Results depend on the experimental design, sample, and measurement.
+
 ## AIDA
 
 Attention, Interest, Desire, Action. A sequence for moving a reader from initial attention to a clear next step.
@@ -11,6 +16,10 @@ Before, After, Bridge. A transformation structure that shows the current state, 
 ## Call To Action
 
 The specific action the reader is asked to take, such as buy, book, subscribe, reply, or click.
+
+## Friction
+
+Effort, confusion, or unnecessary steps that make the requested action harder to complete.
 
 ## Funnel
 
@@ -32,6 +41,14 @@ The reader's current understanding of the problem, solution category, product, a
 
 The explanation of why the offer works. A strong mechanism makes a promise feel believable.
 
+## Message Hierarchy
+
+The order of ideas on a page or across a sequence, chosen around what the reader needs to understand and believe before acting.
+
+## Message Testing
+
+Qualitative evaluation of how target readers understand and respond to a message. It can reveal confusion and objections without establishing a causal conversion lift.
+
 ## Objection
 
 A reason the reader might resist action, such as price, trust, complexity, timing, risk, or fit.
@@ -43,6 +60,10 @@ The full package being sold: product, outcome, price, terms, bonuses, guarantee,
 ## PAS
 
 Problem, Agitate, Solve. A structure that names the problem, raises its importance, then presents the solution.
+
+## Positioning
+
+The market context that helps a particular buyer understand what a product is, which alternatives it competes with, and why its differences matter.
 
 ## Proof
 
@@ -63,6 +84,10 @@ A collection of copy examples used for study and reference.
 ## Unique Selling Proposition
 
 A clear differentiated claim that explains why an offer is meaningfully distinct.
+
+## Voice Of Customer
+
+Language and evidence collected from actual customers or prospects through interviews, reviews, surveys, support conversations, and other research.
 
 ## VSL
 

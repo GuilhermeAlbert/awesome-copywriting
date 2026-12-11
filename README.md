@@ -12,6 +12,8 @@ Inclusion criteria: documented impact, a body of work worth studying, and at lea
 - [Documentation](#documentation)
 - [Players](#players)
 - [Frameworks](#frameworks)
+- [Books](#books)
+- [Research, Testing, and Style](#research-testing-and-style)
 - [Swipe Files & Copy Examples](#swipe-files--copy-examples)
 - [Communities and Newsletters](#communities-and-newsletters)
 
@@ -29,7 +31,7 @@ Great copywriters are strong writers, but better researchers. They understand pe
 
 ## Documentation
 
-See the [docs index](docs/README.md) for companion guides on methodology, frameworks, players, swipe files, reading paths, glossary, and style rules. Start with [methodology](docs/methodology.md) for inclusion criteria and [style guide](docs/style_guide.md) for editorial rules.
+See the [docs index](docs/README.md) for companion guides on methodology, frameworks, players, swipe files, reading paths, research and testing, glossary, and style rules. Start with [methodology](docs/methodology.md) for inclusion criteria and [style guide](docs/style_guide.md) for editorial rules.
 
 ---
 
@@ -48,6 +50,22 @@ Not a traditional copywriter, but one of the clearest modern thinkers on offer c
 - [$100M Offers - free](https://acquisition.com/training/offers)
 - [$100M Leads - free](https://acquisition.com/training/leads)
 - [acquisition.com](https://acquisition.com/)
+
+---
+
+### Ann Handley
+
+Author of _Everybody Writes_. Her articles focus on editing, storytelling, and a consistent voice in business writing.
+
+- [Articles](https://annhandley.com/articles/)
+
+---
+
+### April Dunford
+
+Positioning specialist and author of _Obviously Awesome_. Her work helps writers explain competitive alternatives, differentiated value, and who a product is for before drafting copy.
+
+- [A Quickstart Guide to Positioning](https://www.aprildunford.com/post/a-quickstart-guide-to-positioning)
 
 ---
 
@@ -73,6 +91,14 @@ Specializes in email copywriting. Known for high frequency, strong voice, and li
 
 ---
 
+### Bob Bly
+
+Direct response and B2B copywriter, and author of _The Copywriter's Handbook_. His public articles cover headlines, sales letters, technical products, and email copy.
+
+- [Free How-To Articles](https://www.bly.com/newsite/Pages/articles.php)
+
+---
+
 ### Cicero (106-43 BC)
 
 Rome's greatest orator. Where Aristotle built the theory, Cicero built the practice. He added two ideas modern copywriters still use: **arrangement** (the order of your argument matters as much as its content) and **style** (how something is said changes whether it lands). His five canons, invention, arrangement, style, memory, and delivery, map directly onto how a good sales letter is structured.
@@ -81,17 +107,6 @@ Rome's greatest orator. Where Aristotle built the theory, Cicero built the pract
 
 - [De Oratore - full text](https://www.gutenberg.org/ebooks/9190)
 - [Cicero's rhetorical techniques - overview](https://cxl.com/blog/ancient-copywriting-guide/)
-
----
-
-### Clayton Makepeace (1944-2019)
-
-Specialized in health and financial newsletters and taught research-first copy to a generation of writers.
-
-> _"Great copy begins with great research. The magic isn't in the writing, it's in knowing your prospect better than he knows himself."_
-
-- [The Total Package - archive](https://www.makepeacetotalpackage.com/)
-- [Makepeace ads - swiped.co](https://swiped.co/person/clayton-makepeace/)
 
 ---
 
@@ -104,6 +119,17 @@ Pioneered scientific advertising: split testing, coupon tracking, sampling campa
 - [Scientific Advertising - free full text](https://www.scientificadvertising.com/)
 - [My Life in Advertising - Archive.org](https://archive.org/details/mylifeinadvertis00hopkrich)
 - [Hopkins ads - swiped.co](https://swiped.co/person/claude-c-hopkins/)
+
+---
+
+### Clayton Makepeace (1944-2019)
+
+Specialized in health and financial newsletters and taught research-first copy to a generation of writers.
+
+> _"Great copy begins with great research. The magic isn't in the writing, it's in knowing your prospect better than he knows himself."_
+
+- [The Total Package - archive](https://www.makepeacetotalpackage.com/)
+- [Makepeace ads - swiped.co](https://swiped.co/person/clayton-makepeace/)
 
 ---
 
@@ -136,6 +162,22 @@ Founded Ogilvy & Mather in 1948 and merged brand thinking with direct response d
 - [Ogilvy on Advertising](https://www.amazon.com/Ogilvy-Advertising-David/dp/039472903X)
 - [Confessions of an Advertising Man](https://www.amazon.com/Confessions-Advertising-Man-David-Ogilvy/dp/1614279861)
 - [Ogilvy ads - swiped.co](https://swiped.co/person/david-ogilvy/)
+
+---
+
+### Drayton Bird
+
+Direct marketing writer whose public articles examine headlines, long copy, offers, and the connection between advertising and measurable response.
+
+- [Articles](https://draytonbird.com/articles/)
+
+---
+
+### Eddie Shleyner
+
+Founder of VeryGoodCopy. His short lessons use advertising examples and stories to explain persuasion, creativity, and writing technique.
+
+- [VeryGoodCopy micro-lessons](https://www.verygoodcopy.com/micro-articles)
 
 ---
 
@@ -190,6 +232,14 @@ Known for the **starving crowd** principle: market selection often matters more 
 - [The Boron Letters - free](https://www.theboronletters.com/)
 - [The Gary Halbert Letter - archive](https://www.thegaryhalbertletter.com/)
 - [Halbert ads - swiped.co](https://swiped.co/person/gary-halbert/)
+
+---
+
+### Henneke Duistermaat
+
+Creator of Enchanting Marketing. Her lessons teach conversational sales writing through editing examples, practical exercises, and a structured learning process.
+
+- [How to Teach Yourself Copywriting](https://www.enchantingmarketing.com/learn-copywriting/)
 
 ---
 
@@ -265,6 +315,14 @@ Sold breakthrough consumer products through print and direct mail, then moved to
 
 - [The Adweek Copywriting Handbook](https://www.amazon.com/Adweek-Copywriting-Handbook-Ultimate-Business/dp/0470051248)
 - [Triggers](https://www.amazon.com/Triggers-Psychological-Tricks-Buyers-Subconscious/dp/1891686151)
+
+---
+
+### Laura Belgray
+
+Copywriter behind Talking Shrimp. Study her use of personal stories, humor, and a recognizable voice in email and website copy.
+
+- [Talking Shrimp](https://www.talkingshrimp.com/)
 
 ---
 
@@ -407,6 +465,53 @@ Free lead magnet -> low-ticket front-end -> core offer -> high-ticket upsell -> 
 
 Desired outcome + compressed timeline + risk reversal + obstacle-removing bonuses.
 
+### 4 Us
+
+**Useful, Urgent, Unique, Ultra-specific.** A checklist for assessing headlines and subject lines. Use it to sharpen relevance and specificity; urgency needs a real reason.
+
+- [Unbounce interview and transcript](https://unbounce.com/podcast/copywriting-formula-4-u/)
+
+### PASTOR (Ray Edwards)
+
+**Problem -> Amplify -> Story and Solution -> Transformation and Testimony -> Offer -> Response.** A structure for developing a sales argument from the reader's problem through evidence to a buying decision.
+
+- [Ray Edwards on PASTOR](https://www.rayedwards.com/go/031)
+
+### Conversion Sequence Heuristic (MECLABS)
+
+A diagnostic model for reviewing motivation, value proposition, incentive, friction, and anxiety. Use it to identify what to investigate on a page; its equation organizes thinking rather than predicting a conversion rate.
+
+- [The MECLABS Conversion Heuristic Applied](https://marketingexperiments.com/conversion-marketing/the-meclabs-conversion-heuristic-applied)
+
+---
+
+## Books
+
+These links point to author or publisher pages. The books are paid unless stated otherwise; public excerpts and descriptions help readers assess fit before buying.
+
+- [The Copywriter's Handbook - Robert W. Bly](https://us.macmillan.com/books/9781250238009/thecopywritershandbook/) - A practical introduction to writing ads, sales letters, emails, and website copy.
+- [Everybody Writes - Ann Handley](https://annhandley.com/everybodywrites/) - Writing and editing habits for clear business content, with attention to voice and storytelling.
+- [Hey Whipple, Squeeze This - Luke Sullivan](https://www.wiley.com/en-us/hey-whipple-squeeze-this-the-classic-guide-to-creating-great-advertising-6th-edition-p-9781119819691) - Advertising concepts and creative development across traditional and digital formats.
+- [How to Write Seductive Web Copy - Henneke Duistermaat](https://www.enchantingmarketing.com/how-to-write-seductive-web-copy/) - A step-by-step introduction to writing website copy for a small business.
+- [Nicely Said - Nicole Fenton and Kate Kiefer Lee](https://www.peachpit.com/store/nicely-said-writing-for-the-web-with-style-and-purpose-9780321988195) - Research, voice, tone, and clear writing across websites, emails, and interface flows.
+- [Obviously Awesome - April Dunford](https://www.aprildunford.com/books) - A process for choosing the product context that makes its differentiated value clear.
+- [Persuasive Copywriting - Andy Maslen](https://www.koganpage.com/marketing-communications/persuasive-copywriting-9780749483661) - Exercises and examples for building persuasive arguments and editing sales copy.
+- [Very Good Copy - Eddie Shleyner](https://www.verygoodcopy.com/book) - Short lessons on the thinking and writing habits behind copywriting, storytelling, and creativity.
+
+---
+
+## Research, Testing, and Style
+
+Public guides for finding a message, evaluating it with readers, and making it easier to understand.
+
+- [Copywriting Research Techniques - Copyhackers](https://copyhackers.com/2022/06/copywriting-research/) - Ways to collect customer language and organize evidence before drafting.
+- [Message Testing - Wynter](https://wynter.com/post/message-testing) - A guide to evaluating clarity, relevance, value, and differentiation with target readers; the research platform is paid.
+- [How Users Read on the Web - Nielsen Norman Group](https://www.nngroup.com/articles/how-users-read-on-the-web/) - An early usability study on scanning behavior and the effects of concise, scannable writing.
+- [The Four Dimensions of Tone of Voice - Nielsen Norman Group](https://www.nngroup.com/articles/tone-of-voice-dimensions/) - A practical way to describe and compare humor, formality, respectfulness, and enthusiasm.
+- [Mailchimp Content Style Guide](https://styleguide.mailchimp.com/) - A public example of rules for voice, tone, email, accessibility, and writing for translation.
+
+See [Research and Testing](docs/research_and_testing.md) for a workflow connecting customer evidence, message hierarchy, and evaluation.
+
 ---
 
 ## Swipe Files & Copy Examples
@@ -419,6 +524,15 @@ Archives of real copy worth studying: ads, emails, sales letters, and VSLs.
 - [swiped.co/niche/health/](https://swiped.co/niche/health/) - Health niche swipe file.
 - [Adbeat](https://www.adbeat.com/) - Competitive intelligence on paid display ads.
 - [AdSpy](https://adspy.com/) - Facebook and Instagram ads archive.
+- [Ad*Access - Duke University](https://repository.duke.edu/dc/adaccess) - Historical print advertisements with collection metadata for studying claims, headlines, and campaign context.
+- [Copywriting Examples - Marketing Examples](https://marketingexamples.com/inspiration) - Short examples organized by message type and technique, with editorial breakdowns.
+- [Good Email Copy](https://www.goodemailcopy.com/) - A searchable collection of company emails for studying concise messages and transactional writing.
+- [Google Ads Transparency Center](https://adstransparency.google.com/) - Search advertiser creatives across Google's ad services to compare campaign messages.
+- [Meta Ad Library](https://www.facebook.com/ads/library/) - Search active ads to study hooks, offers, and creative variations; access can depend on region or sign-in.
+- [Really Good Emails](https://reallygoodemails.com/) - Email examples organized by purpose, including welcome, launch, promotional, and abandoned-cart messages.
+- [TikTok Creative Center: Top Ads](https://ads.tiktok.com/business/creativecenter/inspiration/topads/pc/en) - Video ad examples for studying opening hooks, spoken copy, and calls to action; some features require sign-in.
+
+An ad's presence in a library does not establish profitability. Compare the message and context, and record performance as unknown unless the source provides relevant evidence.
 
 ---
 
@@ -426,6 +540,10 @@ Archives of real copy worth studying: ads, emails, sales letters, and VSLs.
 
 - [AWAI](https://www.awai.com/) - American Writers & Artists Institute.
 - [The Copywriter Club](https://thecopywriterclub.com/) - Podcast and community for copywriters.
+- [Copy Chief](https://copychief.com/) - A paid community for direct response writers, with copy feedback, training, and freelance business discussions.
+- [Marketing Examples Newsletter](https://marketingexamples.com/newsletter) - Short campaign breakdowns and copywriting tips from Harry Dry.
+- [Total Annarchy](https://annhandley.com/newsletter/) - Ann Handley's newsletter on writing, voice, storytelling, and communicating with readers.
+- [VeryGoodCopy Newsletter](https://www.verygoodcopy.com/subscribe) - Free email lessons and interviews about copywriting, storytelling, and creativity.
 
 ---
 
