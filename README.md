@@ -529,6 +529,7 @@ Archives of real copy worth studying: ads, emails, sales letters, and VSLs.
 - [Good Email Copy](https://www.goodemailcopy.com/) - A searchable collection of company emails for studying concise messages and transactional writing.
 - [Google Ads Transparency Center](https://adstransparency.google.com/) - Search advertiser creatives across Google's ad services to compare campaign messages.
 - [Meta Ad Library](https://www.facebook.com/ads/library/) - Search active ads to study hooks, offers, and creative variations; access can depend on region or sign-in.
+- [December 2026 TikTok product video examples](https://www.nolyn.ai/case-studies/viral-tiktok-product-videos/2026-12) - A dated collection of 24 US product videos with notes on each opening hook, video structure, and whether its view count includes paid reach.
 - [Really Good Emails](https://reallygoodemails.com/) - Email examples organized by purpose, including welcome, launch, promotional, and abandoned-cart messages.
 - [TikTok Creative Center: Top Ads](https://ads.tiktok.com/business/creativecenter/inspiration/topads/pc/en) - Video ad examples for studying opening hooks, spoken copy, and calls to action; some features require sign-in.
 
