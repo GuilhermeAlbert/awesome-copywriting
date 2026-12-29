@@ -509,6 +509,7 @@ Public guides for finding a message, evaluating it with readers, and making it e
 - [How Users Read on the Web - Nielsen Norman Group](https://www.nngroup.com/articles/how-users-read-on-the-web/) - An early usability study on scanning behavior and the effects of concise, scannable writing.
 - [The Four Dimensions of Tone of Voice - Nielsen Norman Group](https://www.nngroup.com/articles/tone-of-voice-dimensions/) - A practical way to describe and compare humor, formality, respectfulness, and enthusiasm.
 - [Mailchimp Content Style Guide](https://styleguide.mailchimp.com/) - A public example of rules for voice, tone, email, accessibility, and writing for translation.
+- [Shopify Product Page Copy Checklist - KhanCopyX](https://khancopyx.com/resources/shopify-product-page-copy-checklist) - A free, printable 29-point checklist for reviewing product page copy, from the title and opening lines to proof, shipping and returns, and the call to action on mobile.
 
 See [Research and Testing](docs/research_and_testing.md) for a workflow connecting customer evidence, message hierarchy, and evaluation.
 
